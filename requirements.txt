@@ -1,0 +1,4 @@
+telnyx
+python-dotenv
+pandas
+openpyxl 
